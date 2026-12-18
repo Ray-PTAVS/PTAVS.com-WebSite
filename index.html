@@ -21,6 +21,7 @@
         <ul>
           <li><a href="#services">Services</a></li>
           <li><a href="#process">How we work</a></li>
+          <li><a href="#work">Our work</a></li>
           <li><a href="#about">About</a></li>
           <li><a class="nav-cta" href="#contact">Get a quote</a></li>
         </ul>
@@ -48,32 +49,62 @@
       </div>
     </section>
 
+    <!-- MOCKUP idea 1: "Who's it for" picker. Each tile jumps to the matching service. -->
+    <section class="picker" aria-labelledby="picker-h">
+      <div class="wrap">
+        <h2 id="picker-h" class="eyebrow">Start with your space</h2>
+        <ul class="picker-tiles">
+          <li>
+            <a class="tile" href="#svc-commercial">
+              <img src="img/training-room-sm.jpg" srcset="img/training-room-sm.jpg 800w, img/training-room.jpg 1600w" sizes="(max-width: 860px) 100vw, 33vw" alt="" loading="lazy">
+              <span class="tile-label">Business</span>
+              <span class="tile-sub">Conference and training rooms, offices, schools</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile" href="#svc-led">
+              <img src="img/clubhouse-bar-tvs-sm.jpg" srcset="img/clubhouse-bar-tvs-sm.jpg 800w, img/clubhouse-bar-tvs.jpg 1600w" sizes="(max-width: 860px) 100vw, 33vw" alt="" loading="lazy">
+              <span class="tile-label">Clubhouse or venue</span>
+              <span class="tile-sub">Bars, dining rooms, video walls, signage</span>
+            </a>
+          </li>
+          <li>
+            <a class="tile" href="#svc-home">
+              <img src="img/outdoor-tv-sm.jpg" srcset="img/outdoor-tv-sm.jpg 800w, img/outdoor-tv.jpg 1600w" sizes="(max-width: 860px) 100vw, 33vw" alt="" loading="lazy">
+              <span class="tile-label">Home or outdoor</span>
+              <span class="tile-sub">Theaters, whole-home audio, patios and pools</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
     <section class="services" id="services" aria-labelledby="services-h">
       <div class="wrap">
         <h2 id="services-h">What we install</h2>
         <dl class="spec">
-          <div class="spec-row">
+          <div class="spec-row" id="svc-commercial">
             <dt>Commercial AV integration</dt>
             <dd>
               <p>Conference rooms, clubhouses, restaurants and event spaces. Networked DSP audio, video-over-IP distribution, and simple control so staff can run the room without calling anyone.</p>
               <ul class="tags"><li>DSP audio</li><li>Video distribution</li><li>Room control</li><li>Conferencing</li></ul>
             </dd>
           </div>
-          <div class="spec-row">
+          <div class="spec-row" id="svc-led">
             <dt>LED video walls and digital signage</dt>
             <dd>
               <p>Fine-pitch LED walls, display walls and signage networks, with processors set up so every panel matches and content scales cleanly.</p>
               <ul class="tags"><li>LED walls</li><li>Video processors</li><li>Signage players</li><li>Content setup</li></ul>
             </dd>
           </div>
-          <div class="spec-row">
+          <div class="spec-row" id="svc-home">
             <dt>Residential and outdoor AV</dt>
             <dd>
               <p>Home theaters, whole-home audio, and weather-rated audio and video for pools, patios and outdoor kitchens.</p>
               <ul class="tags"><li>Home theater</li><li>Multi-room audio</li><li>Pool and patio</li><li>Outdoor TVs</li></ul>
             </dd>
           </div>
-          <div class="spec-row">
+          <div class="spec-row" id="svc-cabling">
             <dt>Low-voltage cabling</dt>
             <dd>
               <p>Network, audio and video cable runs, terminated, labeled and tested, so the system you build on top of it works the first time.</p>
@@ -105,6 +136,82 @@
             <p>We set levels, test every source and display, and show your team how to use it.</p>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- MOCKUP idea 2: Project spotlights. EDIT: replace each spec line with the town, what went in, and how long it took. -->
+    <section class="work" id="work" aria-labelledby="work-h">
+      <div class="wrap">
+        <h2 id="work-h">Recent work</h2>
+        <div class="jobs">
+          <article class="job">
+            <figure><img src="img/video-wall-finished-sm.jpg" srcset="img/video-wall-finished-sm.jpg 800w, img/video-wall-finished.jpg 1600w" sizes="(max-width: 860px) 100vw, 33vw" alt="Multi-panel video wall above a reading area" loading="lazy"></figure>
+            <h3>Video wall</h3>
+            <p class="job-spec">Town, NJ · display wall and processor · install time</p>
+          </article>
+          <article class="job">
+            <figure><img src="img/clubhouse-dining-sm.jpg" srcset="img/clubhouse-dining-sm.jpg 800w, img/clubhouse-dining.jpg 1600w" sizes="(max-width: 860px) 100vw, 33vw" alt="Clubhouse dining room with TVs above the bar and a large display over the fireplace" loading="lazy"></figure>
+            <h3>Clubhouse bar and dining room</h3>
+            <p class="job-spec">Town, NJ · TVs, distributed video, ceiling audio · install time</p>
+          </article>
+          <article class="job">
+            <figure><img src="img/theater-screen-sm.jpg" srcset="img/theater-screen-sm.jpg 800w, img/theater-screen.jpg 1600w" sizes="(max-width: 860px) 100vw, 33vw" alt="Fixed projection screen in a finished basement theater" loading="lazy"></figure>
+            <h3>Home theater</h3>
+            <p class="job-spec">Town, NJ · screen, in-wall speakers, subwoofer · install time</p>
+          </article>
+        </div>
+        <h3 class="more-h">More installs</h3>
+        <ul class="more">
+            <li><img src="img/bar-video-wall-sm.jpg" srcset="img/bar-video-wall-sm.jpg 800w, img/bar-video-wall.jpg 1600w" sizes="(max-width: 620px) 50vw, 16vw" alt="Video wall above a restaurant bar" loading="lazy"></li>
+            <li><img src="img/patio-tv-sm.jpg" srcset="img/patio-tv-sm.jpg 800w, img/patio-tv.jpg 1600w" sizes="(max-width: 620px) 50vw, 16vw" alt="Weather-rated TV on a patio" loading="lazy"></li>
+            <li><img src="img/listening-room-sm.jpg" srcset="img/listening-room-sm.jpg 800w, img/listening-room.jpg 1600w" sizes="(max-width: 620px) 50vw, 16vw" alt="Listening room with turntable and TV" loading="lazy"></li>
+            <li><img src="img/conference-room-sm.jpg" srcset="img/conference-room-sm.jpg 800w, img/conference-room.jpg 1600w" sizes="(max-width: 620px) 50vw, 16vw" alt="Conference room display and camera" loading="lazy"></li>
+            <li><img src="img/stadium-speaker-sm.jpg" srcset="img/stadium-speaker-sm.jpg 800w, img/stadium-speaker.jpg 1600w" sizes="(max-width: 620px) 50vw, 16vw" alt="Stadium speaker overlooking a sports field" loading="lazy"></li>
+            <li><img src="img/lounge-sm.jpg" srcset="img/lounge-sm.jpg 800w, img/lounge.jpg 1600w" sizes="(max-width: 620px) 50vw, 16vw" alt="Lounge with wall-mounted TV" loading="lazy"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MOCKUP idea 3: Behind the wall. Build photos that show the workmanship. -->
+    <section class="behind" aria-labelledby="behind-h">
+      <div class="wrap">
+        <h2 id="behind-h">Behind the wall</h2>
+        <p class="behind-lede">The part most people never see is the part that decides whether a system still works in five years.</p>
+        <ul class="behind-grid">
+          <li>
+            <figure>
+              <img src="img/credenza-rack.jpg" alt="Equipment rack built into a conference room credenza" loading="lazy">
+              <figcaption><strong>Rack in a credenza.</strong> Gear racked, powered and ventilated inside the furniture, so the room stays clean.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="img/video-wall-frame-sm.jpg" srcset="img/video-wall-frame-sm.jpg 800w, img/video-wall-frame.jpg 1600w" sizes="(max-width: 860px) 100vw, 33vw" alt="Steel mounting frame for a video wall before the displays went on" loading="lazy">
+              <figcaption><strong>Video wall frame.</strong> Squared, leveled and wired before a single panel goes up. That's the wall in Recent work.</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="img/theater-speakers-in-wall-sm.jpg" srcset="img/theater-speakers-in-wall-sm.jpg 800w, img/theater-speakers-in-wall.jpg 1600w" sizes="(max-width: 860px) 100vw, 33vw" alt="In-wall theater speakers installed before the screen" loading="lazy">
+              <figcaption><strong>Theater speakers, pre-screen.</strong> Speakers set at ear height and centered on the screen before it was hung.</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- MOCKUP idea 4: Closing call-to-action band. -->
+    <section class="cta-band" aria-labelledby="cta-h">
+      <div class="wrap cta-row">
+        <div>
+          <h2 id="cta-h">Step one is a site visit.</h2>
+          <p>Tell us about the space and we'll set up a time to walk it with you.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="#contact">Book a site visit</a>
+          <!-- EDIT: add your phone number -->
+          <a class="cta-phone" href="tel:+10000000000">(000) 000-0000</a>
+        </div>
       </div>
     </section>
 
@@ -150,10 +257,40 @@
     </section>
   </main>
 
+  <!-- MOCKUP idea 4: Fuller footer -->
   <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <img src="logo.png" width="900" height="601" alt="Precision Tech &amp; AV Solutions logo">
+        <p>Audio, video and low-voltage installation for businesses, clubhouses and homes.</p>
+      </div>
+      <nav class="footer-col" aria-label="Services">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="#svc-commercial">Commercial AV</a></li>
+          <li><a href="#svc-led">Video walls and signage</a></li>
+          <li><a href="#svc-home">Residential and outdoor</a></li>
+          <li><a href="#svc-cabling">Low-voltage cabling</a></li>
+        </ul>
+      </nav>
+      <div class="footer-col">
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:info@ptavs.com">info@ptavs.com</a></li>
+          <!-- EDIT: add your phone number -->
+          <li><a href="tel:+10000000000">(000) 000-0000</a></li>
+          <li><a href="#contact">Request a quote</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h2>Service area</h2>
+        <!-- EDIT: list the counties you cover -->
+        <p>New Jersey: County, County, County and nearby.</p>
+      </div>
+    </div>
     <div class="wrap footer-row">
       <span>&copy; <span id="yr">2026</span> Precision Tech &amp; AV Solutions</span>
-      <span>Audio, video and low-voltage installation, New Jersey</span>
+      <a href="#top">Back to top</a>
     </div>
   </footer>
 
