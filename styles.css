@@ -149,3 +149,80 @@ a:hover { color: var(--cat6-dark); }
   .site-header li:not(:last-child) { display: none; }
   .steps { grid-template-columns: 1fr; }
 }
+
+/* ---------- MOCKUP additions ---------- */
+img { max-width: 100%; }
+.eyebrow { font-family: var(--f-body); font-size: .9rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); }
+
+/* 1. Who's it for picker */
+.picker { padding: 0 0 clamp(3rem, 7vw, 5rem); }
+.picker-tiles { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.tile { position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: .3rem; padding: 1rem 1.1rem; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 3px; color: #fff; text-decoration: none; background: var(--wall); }
+.tile-label, .tile-sub { position: relative; z-index: 1; }
+.tile-label { font-family: var(--f-display); font-weight: 600; font-size: 1.75rem; line-height: 1.1; }
+.tile-sub { font-size: .95rem; line-height: 1.35; color: #d3dce4; }
+.tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(12,22,32,.92) 0%, rgba(12,22,32,.35) 55%, rgba(12,22,32,0) 100%); }
+.tile-label::after { content: " \2192"; color: var(--led); }
+.tile:hover { color: #fff; }
+.tile:hover img { transform: scale(1.04); }
+@media (prefers-reduced-motion: reduce) { .tile img { transition: none; } }
+.spec-row:target dt { color: var(--cat6); }
+
+/* 2. Project spotlights */
+.work { padding: clamp(3.5rem, 8vw, 6rem) 0; border-top: 1px solid var(--rule); }
+.jobs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; margin-top: 2.5rem; }
+.job figure { margin: 0 0 1rem; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 3px; background: var(--wall); }
+.job figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.job h3 { margin-bottom: .35rem; }
+.job-spec { font-size: .95rem; color: var(--ink-soft); border-top: 2px solid var(--cat6); padding-top: .5rem; display: inline-block; }
+.more-h { font-family: var(--f-body); font-size: .9rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); margin-top: 3rem; }
+.more { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .75rem; }
+.more li { aspect-ratio: 1; overflow: hidden; border-radius: 2px; background: var(--wall); }
+.more img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* 3. Behind the wall */
+.behind { background: var(--wall); color: #d3dce4; padding: clamp(3.5rem, 8vw, 6rem) 0; }
+.behind h2 { color: #fff; }
+.behind-lede { font-size: 1.15rem; margin-top: 1rem; color: #b9c5cf; }
+.behind-grid { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; }
+.behind figure { margin: 0; }
+.behind figure img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 3px; border: 1px solid #23313d; }
+.behind figcaption { margin-top: .9rem; font-size: .98rem; line-height: 1.5; padding-left: .9rem; border-left: 2px solid var(--led); }
+.behind figcaption strong { color: #fff; font-weight: 600; }
+
+
+/* 4a. CTA band */
+.cta-band { background: var(--cat6); color: #fff; padding: clamp(2.5rem, 6vw, 4rem) 0; }
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem 3rem; }
+.cta-band h2 { color: #fff; }
+.cta-band p { margin: .6rem 0 0; color: #dce8f2; }
+.cta-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; }
+.btn-light { background: #fff; color: var(--cat6); border-color: #fff; }
+.btn-light:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
+.cta-phone { font-family: var(--f-display); font-weight: 600; font-size: 1.75rem; color: #fff; text-decoration: none; }
+.cta-phone:hover { color: var(--led); }
+.cta-band + .about { border-top: 0; }
+
+/* 4b. Fuller footer */
+.site-footer { background: var(--ink); color: #b9c5cf; border-top: 0; padding: clamp(3rem, 6vw, 4.5rem) 0 1.5rem; }
+.footer-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr)); gap: 2rem; padding-bottom: 2.5rem; }
+.footer-brand img { display: block; width: 11rem; height: auto; background: #fff; padding: .6rem; border-radius: 3px; margin-bottom: 1rem; }
+.footer-brand p { font-size: .95rem; max-width: 30ch; }
+.footer-col h2 { font-family: var(--f-body); font-size: .85rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #fff; margin-bottom: .9rem; }
+.footer-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+.footer-col p { font-size: .95rem; }
+.site-footer a { color: #d3dce4; text-decoration: none; }
+.site-footer a:hover { color: var(--led); }
+.site-footer .footer-row { border-top: 1px solid #2c3236; padding-top: 1.25rem; font-size: .9rem; }
+
+@media (max-width: 860px) {
+  .picker-tiles, .jobs, .behind-grid { grid-template-columns: 1fr; }
+  .tile { aspect-ratio: 16 / 9; }
+  .more { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 620px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
